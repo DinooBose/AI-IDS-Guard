@@ -1,2 +1,3 @@
-# AI-IDS-Guard
-AI-based Intusion Detection System using Machine Learning.
+# Welcome to your Lovable project
+
+TODO: Document your project here
